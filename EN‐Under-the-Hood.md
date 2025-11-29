@@ -10,15 +10,15 @@ Open STAN provides a developer-friendly REST API for Nancy's public transport sy
 
 Open STAN relies on **two internal APIs**:
 
-1. **STAN Website API (`https://www.reseau-stan.com/`)**  
+### 1. **STAN Website API (`https://www.reseau-stan.com/`)**  
    Used primarily for **real-time data** such as bus arrivals. Open STAN interacts with two main endpoints:
 
-   ### GET `/`
+   #### GET `/`
    - Returns the homepage HTML of the STAN website.  
    - Open STAN scrapes this HTML to retrieve **bus line information**, including line number, name, color, and code.  
    - This scraping is necessary because the official API does not expose a lines endpoint, and some attributes (e.g., line number) are only available through this HTML.  
 
-   ### POST `/?type=476`
+   #### POST `/?type=476`
    - Used to retrieve **real-time arrivals** for a specific bus stop.  
    - Requests must include headers:
      ```
@@ -41,10 +41,10 @@ Open STAN relies on **two internal APIs**:
 
 ---
 
-2. **Navitia-based API (`https://nws-main.hove.io/api/`)**  
+### 2. **Navitia-based API (`https://nws-main.hove.io/api/`)**  
    Used primarily for **static schedules and stop metadata**. This API powers the non-real-time information on the STAN website.
 
-   ### Token Generation (`X-Auth`)
+   #### Token Generation (`X-Auth`)
    - Requests to this API require authentication tokens:
      - `'X-Auth'` for `/api/presign`
      - `'x-auth-token'` for `/api/proxy`
@@ -59,7 +59,7 @@ Open STAN relies on **two internal APIs**:
 
    - This token is required to request **presigned URLs** from `/api/presign` and access the main proxy endpoint. It ensures that Open STAN requests appear as if they originate from the official website.
 
-   ### Presigned URLs
+   #### Presigned URLs
    - Before requesting stop or line data, Open STAN obtains a **presigned URL** from:
      ```
      POST /api/presign
@@ -67,7 +67,7 @@ Open STAN relies on **two internal APIs**:
    - The request requires the generated `X-Auth` token and a JSON body specifying the target endpoint.  
    - The response contains a presigned URL for the main API request.
 
-   ### Proxy Request
+   #### Proxy Request
    - Open STAN sends a POST request to `/api/proxy` with:
      ```json
      {
