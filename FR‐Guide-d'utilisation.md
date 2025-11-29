@@ -20,6 +20,7 @@ Tous les endpoints sont préfixés par `/` (ex. : `/stops`, `/lines`, `/arrivals
 ## Endpoint de documentation
 
 La documentation est disponible sur l'API grâce à l'endpoint `/docs`. Celui-ci utilise l'interface Swagger, commune dans la documentation d'APIs.
+Pour visualiser la documentation, vous pouvez ouvrir [http://localhost:3000/docs](http://localhost:3000/docs) sur votre navigateur.
 
 ## 1. Arrêts (Stops)
 
