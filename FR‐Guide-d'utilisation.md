@@ -195,4 +195,4 @@ curl "http://localhost:3000/arrivals?stop=stop_area:GST:SA:HDRUZ&line=T1"
 
 ---
 
-Voir la [Référence API](./API-Reference) pour la documentation complète des endpoints et des exemples avancés.
+Consultez [Fonctionnement interne]() pour comprendre comment Open STAN utilise les endpoints internes du site STAN pour fournir les données de transport.
