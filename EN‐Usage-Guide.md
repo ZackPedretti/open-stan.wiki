@@ -22,6 +22,7 @@ All endpoints are prefixed with `/` (e.g., `/stops`, `/lines`, `/arrivals`).
 ## Documentation endpoint
 
 The API comes with a documentation endpoint at `/docs`. It uses the Swagger interface, commonly used for API documentation.
+To visit it, you can open [http://localhost:3000/docs](http://localhost:3000/docs) in your browser.
 
 ## 1. Stops
 
