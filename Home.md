@@ -4,6 +4,8 @@ Because STAN does not offer a public developer API, this project reverse-enginee
 
 [French version | Version française](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Home)
 
+---
+
 # 🚀 Quick Links
 - [What is Open STAN?](#what-is-open-stan)
 - [Installation](https://github.com/ZackPedretti/open-stan/wiki/Installation)
