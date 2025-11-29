@@ -75,4 +75,4 @@ http://localhost:3000
 ## Améliorations futures
 - Créer une image Docker plus légère avec **musl** serait intéressant, mais je n’ai pas trouvé de solution fonctionnelle car la crate `reqwest` utilise OpenSSL.
 
-Voir le [Guide d’utilisation](./Usage-Guide) pour explorer les endpoints et des exemples de requêtes.
+Voir le [Guide d’utilisation](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Guide-d'utilisation) pour explorer les endpoints et des exemples de requêtes.
