@@ -8,8 +8,8 @@ Because STAN does not offer a public developer API, this project reverse-enginee
 
 # 🚀 Quick Links
 - [What is Open STAN?](#what-is-open-stan)
-- [Installation](https://github.com/ZackPedretti/open-stan/wiki/Installation)
-- Usage Guide
+- [Installation](https://github.com/ZackPedretti/open-stan/wiki/EN-Installation)
+- [Usage Guide](https://github.com/ZackPedretti/open-stan/wiki/EN%E2%80%90Usage-Guide)
 - API Reference
 - Configuration
 - Under the Hood
