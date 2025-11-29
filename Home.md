@@ -3,7 +3,7 @@ Open STAN is an open-source, community-driven REST API that exposes public trans
 Because STAN does not offer a public developer API, this project reverse-engineers the endpoints used by the official website and provides them through a clean, documented, and stable REST interface.
 
 # 🚀 Quick Links
-- What is Open STAN?
+- [What is Open STAN?](#what-is-open-stan)
 - Installation
 - Usage Guide
 - API Reference
