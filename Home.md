@@ -11,9 +11,9 @@ Because STAN does not offer a public developer API, this project reverse-enginee
 - [Installation](https://github.com/ZackPedretti/open-stan/wiki/EN-Installation)
 - [Usage Guide](https://github.com/ZackPedretti/open-stan/wiki/EN%E2%80%90Usage-Guide)
 - Under the Hood
+- Architecture
 - Contributing
 - Tests
-- Architecture
 
 Open STAN makes it easy for developers, researchers, and local community projects to build tools, dashboards, and applications using real-time mobility data.
 
