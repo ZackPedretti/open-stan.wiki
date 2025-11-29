@@ -19,6 +19,10 @@ All endpoints are prefixed with `/` (e.g., `/stops`, `/lines`, `/arrivals`).
 
 ---
 
+## Documentation endpoint
+
+The API comes with a documentation endpoint at `/docs`. It uses the Swagger interface, commonly used for API documentation.
+
 ## 1. Stops
 
 Retrieve information about bus stops.
