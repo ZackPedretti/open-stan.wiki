@@ -6,7 +6,7 @@ Comme STAN ne propose pas d’API publique pour les développeurs, ce projet a *
 - [Qu’est-ce qu’Open STAN ?](#quest-ce-quopen-stan-)
 - [Installation](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Installation)
 - [Guide d’utilisation](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Guide-d'utilisation)
-- Fonctionnement interne
+- [Fonctionnement Interne](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Fonctionnement-Interne)
 - Architecture
 - Contribuer
 - Tests
@@ -42,4 +42,4 @@ Open STAN est une API REST open-source et communautaire qui centralise et normal
 ---
 
 ## Note rapide sur l’éthique et l’utilisation
-Open STAN récupère les données disponibles publiquement sur le site d
+Open STAN récupère les données disponibles publiquement sur le site de STAN ; toutefois, soyez respectueux : respectez les conditions d’utilisation du service original, évitez les patterns de scraping abusifs et appliquez un cache et des limites de requêtes raisonnables. Si STAN publie une API officielle à l’avenir, ce projet pourra s’adapter pour l’utiliser à la place.
