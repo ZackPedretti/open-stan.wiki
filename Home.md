@@ -2,11 +2,11 @@
 Open STAN is an open-source, community-driven REST API that exposes public transport data for Nancy, France.
 Because STAN does not offer a public developer API, this project reverse-engineers the endpoints used by the official website and provides them through a clean, documented, and stable REST interface.
 
-[French version | Version française](./FR-Home)
+[French version | Version française](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Home)
 
 # 🚀 Quick Links
 - [What is Open STAN?](#what-is-open-stan)
-- Installation
+- [Installation](https://github.com/ZackPedretti/open-stan/wiki/Installation)
 - Usage Guide
 - API Reference
 - Configuration
