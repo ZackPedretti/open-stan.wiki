@@ -8,15 +8,15 @@ Open STAN fournit une API REST conviviale pour les développeurs du système de 
 
 Open STAN s’appuie sur **deux APIs internes** :
 
-1. **API du site STAN (`https://www.reseau-stan.com/`)**  
+### 1. **API du site STAN (`https://www.reseau-stan.com/`)**  
    Principalement utilisée pour les **données en temps réel** comme les arrivées des bus. Open STAN interagit avec deux endpoints principaux :
 
-   ### GET `/`
+   #### GET `/`
    - Retourne le HTML de la page d’accueil du site STAN.  
    - Open STAN analyse ce HTML pour récupérer les **informations sur les lignes de bus**, incluant le numéro, le nom, la couleur et le code de la ligne.  
    - Ce scraping est nécessaire car l’API officielle ne propose pas de endpoint pour les lignes, et certains attributs (comme le numéro de ligne) ne sont disponibles que via ce HTML.  
 
-   ### POST `/?type=476`
+   #### POST `/?type=476`
    - Utilisé pour récupérer les **arrivées en temps réel** à un arrêt spécifique.  
    - Les requêtes doivent inclure les headers suivants :
      ```
@@ -39,10 +39,10 @@ Open STAN s’appuie sur **deux APIs internes** :
 
 ---
 
-2. **API basée sur Navitia (`https://nws-main.hove.io/api/`)**  
+### 2. **API basée sur Navitia (`https://nws-main.hove.io/api/`)**  
    Principalement utilisée pour les **horaires statiques et les métadonnées des arrêts**. Cette API fournit les informations non temps réel du site STAN.
 
-   ### Génération de token (`X-Auth`)
+   #### Génération de token (`X-Auth`)
    - Les requêtes vers cette API nécessitent des tokens d’authentification :
      - `'X-Auth'` pour `/api/presign`  
      - `'x-auth-token'` pour `/api/proxy`  
@@ -57,7 +57,7 @@ Open STAN s’appuie sur **deux APIs internes** :
 
    - Ce token est requis pour obtenir des **URLs pré-signées** via `/api/presign` et accéder au endpoint proxy principal. Il garantit que les requêtes Open STAN apparaissent comme provenant du site officiel.
 
-   ### URLs pré-signées
+   #### URLs pré-signées
    - Avant de récupérer les données d’arrêts ou de lignes, Open STAN obtient une **URL pré-signée** via :
      ```
      POST /api/presign
@@ -65,7 +65,7 @@ Open STAN s’appuie sur **deux APIs internes** :
    - La requête nécessite le token `X-Auth` généré et un corps JSON spécifiant le endpoint cible.  
    - La réponse contient l’URL pré-signée pour la requête principale.
 
-   ### Requête proxy
+   #### Requête proxy
    - Open STAN envoie une requête POST à `/api/proxy` avec :
      ```json
      {
