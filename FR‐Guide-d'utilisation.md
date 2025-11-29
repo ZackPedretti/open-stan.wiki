@@ -17,6 +17,10 @@ Tous les endpoints sont préfixés par `/` (ex. : `/stops`, `/lines`, `/arrivals
 
 ---
 
+## Endpoint de documentation
+
+La documentation est disponible sur l'API grâce à l'endpoint `/docs`. Celui-ci utilise l'interface Swagger, commune dans la documentation d'APIs.
+
 ## 1. Arrêts (Stops)
 
 Récupère les informations sur les arrêts de bus.
