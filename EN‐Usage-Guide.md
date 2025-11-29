@@ -197,4 +197,4 @@ curl "http://localhost:3000/arrivals?stop=stop_area:GST:SA:HDRUZ&line=T1"
 
 ---
 
-See [Under the Hood]() to learn how Open STAN leverages internal STAN endpoints to provide transit data.
+See [Under the Hood](https://github.com/ZackPedretti/open-stan/wiki/EN%E2%80%90Under-the-Hood) to learn how Open STAN leverages internal STAN endpoints to provide transit data.
