@@ -2,6 +2,8 @@
 
 Open STAN provides a developer-friendly REST API for Nancy's public transport system by reverse-engineering the internal APIs used by the official STAN website. Since no official public API is available, Open STAN combines HTML scraping, token generation, and presigned API calls to provide real-time and static transit data in a normalized format.
 
+[French version | Version française](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Fonctionnement-Interne)
+
 ---
 
 ## Internal APIs Used
