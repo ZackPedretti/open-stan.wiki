@@ -3,7 +3,7 @@
 Open STAN exposes endpoints for **bus lines, stops, and real-time arrivals** in Nancy.  
 This page explains how to interact with the API and provides example requests and responses.
 
-[French version | Version française](https://github.com/ZackPedretti/open-stan/wiki/FR-Usage Guide)
+[French version | Version française](https://github.com/ZackPedretti/open-stan/wiki/FR-Usage-Guide)
 
 ---
 
