@@ -2,6 +2,8 @@
 
 Open STAN can be run locally or in production using Docker, or you can build it from source using Rust. Choose the method that best suits your environment.
 
+[French version | Version française](./FR-Installation)
+
 ---
 
 ## Option 1 — Using Docker (recommended)
