@@ -73,7 +73,7 @@ Open STAN ne dispose actuellement que de peu de tests automatisés, mais cela es
 Une crate dédiée aux tests est prévue pour faciliter la vérification de **toutes les fonctions effectuant des requêtes**.
 
 Une page séparée décrit les objectifs et la structure prévue :  
-➡️ Consultez la **[page Tests du wiki](./Tests)**.
+➡️ Consultez la **[page Tests du wiki](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Tests)**.
 
 Les contributeurs sont encouragés à garder la testabilité en tête lorsqu’ils développent de nouvelles fonctionnalités, même avant l’arrivée de la suite de tests complète.
 
