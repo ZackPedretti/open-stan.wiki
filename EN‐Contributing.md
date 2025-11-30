@@ -72,7 +72,7 @@ Open STAN currently lacks automated tests, but this is **temporary**.
 A crate to test endpoints more easily is planned to streamline testing for **every function that makes requests**.
 
 A separate page explains the testing goals and future structure:  
-➡️ See the **[Tests wiki page](./Tests)**.
+➡️ See the **[Tests wiki page](https://github.com/ZackPedretti/open-stan/wiki/EN%E2%80%90Tests)**.
 
 Contributors are encouraged to keep testability in mind when designing new features, even before the full test suite is introduced.
 
