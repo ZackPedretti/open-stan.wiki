@@ -7,9 +7,9 @@ Comme STAN ne propose pas d’API publique pour les développeurs, ce projet a *
 - [Installation](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Installation)
 - [Guide d’utilisation](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Guide-d'utilisation)
 - [Fonctionnement Interne](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Fonctionnement-Interne)
-- Architecture
-- Contribuer
-- Tests
+- [Architecture](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Architecture)
+- [Contribuer](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Contribuer)
+- [Tests](https://github.com/ZackPedretti/open-stan/wiki/FR%E2%80%90Tests)
 
 Open STAN facilite la création d’outils, de tableaux de bord et d’applications utilisant des données de mobilité en temps réel pour les développeurs, chercheurs et projets communautaires locaux.
 
